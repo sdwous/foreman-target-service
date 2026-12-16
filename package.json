@@ -1,0 +1,10 @@
+{
+  "name": "foreman-target-service",
+  "version": "1.0.0",
+  "description": "Sample service with honestly disclosed legacy tech debt — the repo FOREMAN maintains overnight.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  }
+}
