@@ -3,11 +3,9 @@
 import { createServer } from 'node:http';
 import { priceWithTax, formatMoney } from './money.mjs';
 
-console.log('booting target service (legacy debug log)');
 
 export function handleQuote(items) {
   const subtotal = items.reduce((sum, i) => sum + i.price * i.qty, 0);
-  console.log('quote subtotal', subtotal);
   return { subtotal, total: priceWithTax(subtotal), display: formatMoney(priceWithTax(subtotal)) };
 }
 
