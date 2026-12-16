@@ -5,6 +5,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "start": "node src/index.mjs"
+    "start": "node src/index.mjs",
+    "test": "node --test"
   }
 }
