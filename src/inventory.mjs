@@ -13,7 +13,6 @@ export function createInventory(products = seed) {
   const bySku = new Map(products.map((p) => [p.sku, { ...p }]));
   return {
     list() {
-      console.log('inventory list', bySku.size);
       return [...bySku.values()].map((p) => ({ ...p }));
     },
     get(sku) {
@@ -27,7 +26,6 @@ export function createInventory(products = seed) {
       if (!Number.isInteger(qty) || qty <= 0) throw new ValidationError('qty must be a positive integer');
       if (product.stock < qty) throw new ValidationError(`insufficient stock for ${sku}`);
       product.stock -= qty;
-      console.log('reserved', sku, qty, product.stock);
       return { ...product };
     },
     restock(sku, qty) {
