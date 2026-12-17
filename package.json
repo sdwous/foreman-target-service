@@ -1,12 +1,13 @@
 {
   "name": "foreman-target-service",
   "version": "1.1.0",
-  "description": "Small commerce sample service with honestly disclosed legacy tech debt \u2014 the repo FOREMAN maintains overnight.",
+  "description": "Small commerce sample service with honestly disclosed legacy tech debt — the repo FOREMAN maintains overnight.",
   "type": "module",
   "license": "MIT",
   "scripts": {
     "start": "node src/index.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "lint": "for f in src/*.mjs; do node --check \"$f\" || exit 1; done"
   },
   "engines": {
     "node": ">=22.18"
