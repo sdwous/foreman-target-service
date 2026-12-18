@@ -30,7 +30,6 @@ export function createOrderService({ inventory, config }) {
         status: 'confirmed',
       };
       orders.set(order.id, order);
-      console.log('order placed', order.id, order.grandTotal);
       return { ...order };
     },
     get(id) {
