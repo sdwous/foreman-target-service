@@ -20,7 +20,6 @@ export function parseQuantity(raw) {
   // Legacy behaviour: unparsable input becomes NaN and callers must cope.
   // TODO: throw ValidationError here instead of leaking NaN downstream.
   const n = parseInt(raw, 10);
-  console.log('parseQuantity', raw, n);
   return n;
 }
 export function isEmail(value) {
