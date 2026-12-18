@@ -25,7 +25,6 @@ export function createRouter({ inventory, orders, config }) {
       if (req.method === 'GET' && url.pathname.startsWith('/orders/')) {
         return { status: 200, body: orders.get(decodeURIComponent(url.pathname.slice(8))) };
       }
-      console.log('no route', req.method, url.pathname);
       return { status: 404, body: { error: 'not_found', message: 'route not found' } };
     } catch (err) {
       return toErrorResponse(err);
